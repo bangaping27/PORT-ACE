@@ -18,7 +18,7 @@ Traditional port managers are just lists. **PORTACE** is a workspace assistant:
 ## 🚀 Quick Start
 
 ### For Users (Download)
-1. Download the latest `portace.exe` from [Releases](https://github.com/bangaping27/portace/releases).
+1. Download the latest `portace.exe` from [PORT-ACE Repository](https://github.com/bangaping27/PORT-ACE).
 2. Run as Administrator (required for killing processes).
 3. Access everything from your System Tray.
 
@@ -27,8 +27,8 @@ Ensure you have Go 1.22+ and `go-winres` installed.
 
 ```bash
 # Clone & Setup
-git clone https://github.com/bangaping27/portace.git
-cd portace
+git clone https://github.com/bangaping27/PORT-ACE.git
+cd PORT-ACE
 go mod tidy
 
 # Generate Windows Resources (Icon/Manifest)
