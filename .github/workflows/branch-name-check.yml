@@ -1,0 +1,17 @@
+name: Branch Name Check
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize]
+
+jobs:
+  check-branch-name:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Branch Name
+        uses: mskandalis/branch-name-lint@v1.1.1
+        with:
+          regex: '^(feat|fix|docs|refactor|chore|test|style)\/.*'
+          allowed_prefixes: 'feat,fix,docs,refactor,chore,test,style'
+          ignore_branches: 'main,develop,master'
+          error_msg: "Branch name must follow the convention: (feat|fix|docs|refactor|chore|test|style)/branch-name"
