@@ -32,7 +32,7 @@ jobs:
       - name: Build
         run: |
           go-winres make
-          go build -v -ldflags="-H windowsgui" -o portace.exe ./...
+          go build -v -ldflags="-H windowsgui" -o portace.exe .
 
       - name: Test
         run: go test -v ./...
